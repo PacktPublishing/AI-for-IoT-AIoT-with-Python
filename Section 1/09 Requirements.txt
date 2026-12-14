@@ -1,0 +1,7 @@
+# AI for IoT: Machine Learning, Deep Learning & TinyML
+# Module 1 starter libraries. Install with:  pip install -r requirements.txt
+# MQTT and MongoDB libraries are introduced in the labs that use them.
+numpy
+pandas
+scikit-learn
+notebook

@@ -1,0 +1,45 @@
+MODULE 11 RESOURCES: SHORT DESCRIPTIONS TO PASTE INTO THE COURSE PLATFORM
+AI for IoT: Machine Learning, Deep Learning & TinyML
+
+LECTURE 11.1  Agenda: Cloud AI for IoT
+- Cloud_AI_Cheat_Sheet.pdf: One page on what the cloud adds to AIoT and how edge and cloud share the work. Keep it beside you through the module.
+- Module11_Glossary.pdf: Plain-language definitions of the key terms in this module, for quick lookup.
+
+LECTURE 11.2  Cloud IoT Platforms for AI
+- Cloud_IoT_Platforms_Cheat_Sheet.pdf: The five jobs of a cloud IoT platform, the six choice questions and managed versus build-your-own, on one page.
+- Platform_Choice_Scorecard.pdf: A fillable scorecard to compare three platforms on your own use case. Product names change, so check current documentation.
+
+LECTURE 11.3  Cloud-Based ML Model Training
+- Cloud_Training_Cheat_Sheet.pdf: The five-step training loop and the model lifecycle with MLOps, summarised on one page.
+- model_lifecycle_notebook.ipynb: Run an experiment log, a model registry with an approval gate and a retrain on drifted data for Machine M-17. Runs in a few minutes on a laptop.
+
+LECTURE 11.4  AI Inference at Scale
+- Inference_at_Scale_Cheat_Sheet.pdf: Serving modes, six scaling strategies and the pilot-to-fleet checklist on one page.
+- serving_and_cost_notebook.ipynb: Measure how batching, smaller models, autoscaling and edge filtering change throughput and cost. Speeds depend on your machine.
+- Pilot_to_Fleet_Cost_Calculator.xlsx: Enter your own prices and see cost per device at 40, 400, 4,000 and 40,000 devices, with and without edge filtering. All prices are examples.
+
+LECTURE 11.5  Real-Time Analytics and Dashboards
+- Analytics_and_Dashboards_Cheat_Sheet.pdf: Three speeds, the five-step stream, window types and dashboard design habits on one page.
+- streaming_windows_and_alerts_notebook.ipynb: Simulate a sensor stream, compare tumbling and sliding windows, test alert rules and draw a dashboard.
+- Dashboard_Design_Canvas.pdf: A fillable canvas to design a dashboard for one reader and one decision.
+- Worked_Example_M17_Operator_View.pdf: A completed canvas for the operator of Machine M-17.
+
+LECTURE 11.6  Monitoring ML Models in Production
+- Monitoring_and_Drift_Cheat_Sheet.pdf: Three monitoring levels, data and concept drift, and the response loop on one page.
+- drift_monitoring_notebook.ipynb: Detect data drift with PSI and KS tests, then compare recalibration with retraining over a 10-week timeline.
+- Monitoring_Plan_Canvas.pdf: A fillable canvas for a monitoring plan with thresholds, feedback and rollback.
+- Worked_Example_M17_Monitoring_Plan.pdf: A completed plan for the Machine M-17 failure-risk model.
+
+LECTURE 11.7  Digital Twins in AIoT
+- Digital_Twins_Cheat_Sheet.pdf: Simulation versus twin, the six-step twin loop, four levels and four questions before you build.
+- digital_twin_m17_notebook.ipynb: Build a small physics twin of a bearing, forecast hours to the limit, test what-if loads, and see how simulated faults help or mislead.
+- Twin_Readiness_Canvas.pdf: A fillable canvas to decide whether and how to build a twin.
+- Worked_Example_M17_Twin.pdf: A completed canvas for the Machine M-17 bearing.
+
+LECTURE 11.8  Wrap-up: From Cloud to Edge AI Deployment
+- Cloud_to_Edge_Deployment_Checklist.pdf: The four questions before deploying, plus pilot versus fleet, as a fillable checklist.
+- Worked_Example_M17_Deployment_Checklist.pdf: A completed checklist for the Machine M-17 vibration system.
+
+QUIZ AND ASSIGNMENTS
+- Quizzes/Quiz10_Cloud_AI_Deployment.docx (instructor version with answers): Thirty-one questions across lectures 11.1 to 11.8. Place after lecture 11.8.
+- Assignments/Module11_Assignments.docx: Assignment 1 short answer, Assignment 2 practical cloud deployment plan, Assignment 3 optional numbers. Sample answers and an answer key are included for the instructor.

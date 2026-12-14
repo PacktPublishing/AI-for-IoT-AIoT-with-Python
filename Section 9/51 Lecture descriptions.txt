@@ -1,0 +1,60 @@
+MODULE 9: EDGE AI AND TINYML. DOWNLOADABLE RESOURCE DESCRIPTIONS
+Paste each description next to the file when you upload it to the lecture.
+
+LECTURE 9.1  Edge AI, Part 1
+- Edge_AI_Cheat_Sheet.pdf
+  One page on why cloud-only AI struggles (latency, connectivity, bandwidth and cost), the four advantages of the edge, the edge pipeline, the hybrid loop and the main challenges. Covers lectures 9.1 and 9.2.
+- Module9_Glossary.pdf
+  Plain-language meanings of the terms used across Module 9, from edge and TinyML to canary rollout. Keep it beside you while you watch.
+
+LECTURE 9.2  Edge AI, Part 2
+- Edge_AI_Cheat_Sheet.pdf
+  The same one-page summary, for review after this lecture: the pipeline (collect, preprocess, infer, act), the five-step hybrid loop, and six challenges with four responses.
+
+LECTURE 9.3  TinyML
+- TinyML_Cheat_Sheet.pdf
+  One page on microcontrollers, Edge AI versus TinyML, five reasons TinyML matters, the three-layer voice assistant and the six-step TinyML pipeline. Memory figures are typical, so check your board's datasheet.
+- tinyml_pipeline_and_footprint.ipynb
+  A tested notebook. Turn raw vibration windows into a few features, train small models, estimate their size in KB, and check whether each fits a microcontroller. Uses made-up data and needs only numpy, pandas and scikit-learn.
+
+LECTURE 9.4  Edge vs Cloud Inference
+- Edge_vs_Cloud_Decision_Guide.pdf
+  Six factors, the three-question decision path and the three outcomes (edge, cloud, hybrid), with a note on how to think about cost.
+- Where_Should_It_Run_Canvas.pdf
+  A fillable eight-box canvas. Type straight into the PDF to decide where your own system should run.
+- Worked_Example_Machine_M17.pdf
+  The same canvas filled in for Machine M-17 vibration monitoring, as a model answer.
+- Edge_vs_Cloud_Cost_Calculator.xlsx
+  A simple calculator comparing cloud-only and hybrid cost over time, with a break-even point. The lecture does not quote prices, so every price in the file is an example. Replace the yellow cells with your own quotes.
+
+LECTURE 9.5  Hardware and Ecosystems
+- Hardware_and_Ecosystems_Cheat_Sheet.pdf
+  The hardware spectrum from microcontrollers to edge GPU modules, six processing units, the software stack and co-design. Product names change quickly, so check what is current.
+- Hardware_Shortlist_Worksheet.pdf
+  A fillable worksheet for comparing three candidate boards on memory, power, runtimes, price and fit, then recording your choice and why.
+Quiz 8 (Quizzes folder) goes after this lecture, with Assignments 1 and 2.
+
+LECTURE 9.6  Model Optimisation
+- Model_Optimisation_Cheat_Sheet.pdf
+  Quantisation (post-training and quantisation-aware), pruning (structured and unstructured), distillation, efficient architectures and the optimisation loop on one page.
+- optimisation_loop_notebook.ipynb
+  A tested notebook that runs the loop on a small network: baseline, 8-bit quantisation, fewer bits, both kinds of pruning, distillation and a combined model, with a results table against a size and accuracy target. All int8 is simulated on a computer, so test speed on the real device.
+
+LECTURE 9.7  Deployment
+- Deployment_Cheat_Sheet.pdf
+  The six deployment steps, model formats (LiteRT, ONNX Runtime, TensorRT, ExecuTorch), fleet management and the continuous loop. Platform names change, so verify current status.
+- Deployment_Readiness_Checklist.pdf
+  A fillable checklist covering train, optimise, convert, package, deploy, monitor, rollback and the feedback loop.
+- fleet_update_simulation.ipynb
+  A tested notebook with a simulated fleet of 20 devices: model registry, conversion check, staged rollout with a pass rule, a bad update caught by the canary and rolled back, and a retraining loop after the world changes. No real devices needed.
+Quiz 9 (Quizzes folder) goes after this lecture. Assignment 3 is optional.
+
+QUIZZES (Quizzes folder, instructor versions with answers and explanations)
+- Quiz8_Edge_AI_Concepts.docx: 20 questions on lectures 9.1 to 9.5. Place after 9.5.
+- Quiz9_TinyML_and_Model_Optimisation.docx: 15 questions on lectures 9.3, 9.6 and 9.7. Place after 9.7.
+
+ASSIGNMENTS (Assignments folder)
+- Module9_Assignments.docx
+  Assignment 1: six short-answer questions with sample answers (after 9.5).
+  Assignment 2: practical design using the canvas, the hardware worksheet and a one-page architecture, with three sample use cases (after 9.5).
+  Assignment 3 (optional): the numbers behind optimisation and deployment, with an answer key (after 9.7).
